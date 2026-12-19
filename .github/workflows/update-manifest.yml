@@ -32,9 +32,8 @@ on:
       - '.github/workflows/update-manifest.yml'
   # Dispatches do not retry. A 401 or a dropped event otherwise means this
   # bucket silently stops tracking releases and every user's `scoop update`
-  # quietly keeps them on an old version, which is the exact failure the APT
-  # archive carries a weekly schedule against. It costs nothing here for the
-  # same reason: the run is idempotent, and commits nothing when the manifest
+  # quietly keeps them on an old version. The weekly run costs nothing: the
+  # run is idempotent, and commits nothing when the manifest
   # already names the newest release.
   schedule:
     - cron: '41 4 * * 1'
