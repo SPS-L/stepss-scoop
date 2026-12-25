@@ -53,7 +53,7 @@ manifest carries a `suggest` rather than a `depends` and installs nothing:
 ```powershell
 scoop install msys2
 msys2                 # then, in the MSYS2 shell that opens:
-pacman -S mingw-w64-x86_64-gcc-fortran mingw-w64-x86_64-openblas make
+pacman -S mingw-w64-ucrt-x86_64-gcc-fortran mingw-w64-ucrt-x86_64-openblas make
 ```
 
 STEPSS looks for a Scoop-installed MSYS2 at `%SCOOP%\apps\msys2\current` and

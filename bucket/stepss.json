@@ -90,7 +90,7 @@
     "a large download, nothing else in STEPSS needs it, and most users can skip this:",
     "    scoop install msys2",
     "    msys2                 # then, in the MSYS2 shell that opens:",
-    "    pacman -S mingw-w64-x86_64-gcc-fortran mingw-w64-x86_64-openblas make",
+    "    pacman -S mingw-w64-ucrt-x86_64-gcc-fortran mingw-w64-ucrt-x86_64-openblas make",
     "STEPSS finds a Scoop-installed MSYS2 on its own; there is no MSYS2_ROOT to set."
   ],
   "checkver": {
