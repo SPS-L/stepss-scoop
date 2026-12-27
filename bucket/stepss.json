@@ -9,7 +9,7 @@
     "afterwards stops resolving here, while older tags stay un-resyncable because",
     "the new name never existed on them."
   ],
-  "version": "4.06",
+  "version": "4.7",
   "description": "Static and Transient Electric Power Systems Simulation: dynamic simulation, power flow and small-signal stability analysis of electric power systems",
   "homepage": "https://stepss.sps-lab.org/",
   "license": {
@@ -18,8 +18,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/SPS-L/stepss-java-ui/releases/download/v4.06/STEPSS-4.06-windows.zip",
-      "hash": "b462ec0f1c2fa62c3c51240f8aefc75e839768b636608c493d4cccc92847d0f4"
+      "url": "https://github.com/SPS-L/stepss-java-ui/releases/download/v4.7/STEPSS-4.7-windows.zip",
+      "hash": "15321fd6e78539d2d83025722c1537947fa2b13c64f34033071a3820de109320"
     }
   },
   "extract_dir": "STEPSS",
